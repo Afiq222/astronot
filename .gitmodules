@@ -1,0 +1,15 @@
+[submodule "skills/astronot-nulis"]
+	path = skills/astronot-nulis
+	url = https://github.com/Afiq222/astronot-nulis.git
+[submodule "skills/astronot-cekkutipan"]
+	path = skills/astronot-cekkutipan
+	url = https://github.com/Afiq222/astronot-cekkutipan.git
+[submodule "skills/astronot-nyaripaper"]
+	path = skills/astronot-nyaripaper
+	url = https://github.com/Afiq222/astronot-nyaripaper.git
+[submodule "skills/astronot-latiansidang"]
+	path = skills/astronot-latiansidang
+	url = https://github.com/Afiq222/astronot-latiansidang.git
+[submodule "skills/astronot-beresinfolder"]
+	path = skills/astronot-beresinfolder
+	url = https://github.com/Afiq222/astronot-beresinfolder.git

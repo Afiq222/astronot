@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Seri astronot: skill Claude Code buat pejuang skripsi">
+  <defs>
+    <linearGradient id="langit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.55" stop-color="#1b1446"/>
+      <stop offset="1" stop-color="#3a1c5c"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="0.35" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#ffb37a"/>
+      <stop offset="0.6" stop-color="#e2683c"/>
+      <stop offset="1" stop-color="#8a2f2a"/>
+    </radialGradient>
+    <radialGradient id="kabut" cx="0.8" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#7b5cff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#7b5cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="api" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd27a"/>
+      <stop offset="1" stop-color="#ff5e3a" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .bintang { fill: #ffffff; animation: kelip 3s ease-in-out infinite; }
+      .b2 { animation-delay: 0.8s; } .b3 { animation-delay: 1.6s; } .b4 { animation-delay: 2.3s; }
+      @keyframes kelip { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+      .roket { animation: melayang 4s ease-in-out infinite; }
+      @keyframes melayang { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(0px, -10px); } }
+      .api { animation: nyala 0.35s ease-in-out infinite alternate; transform-origin: 0px 0px; }
+      @keyframes nyala { from { opacity: 0.6; } to { opacity: 1; } }
+      .judul { font: 800 64px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; letter-spacing: 1px; }
+      .sub { font: 500 24px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #c9c3ff; }
+      .kecil { font: 600 16px 'Consolas', 'Courier New', monospace; fill: #ffd27a; letter-spacing: 2px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#langit)"/>
+  <rect width="1200" height="320" fill="url(#kabut)"/>
+
+  <!-- bintang -->
+  <g>
+    <circle class="bintang" cx="60" cy="40" r="1.6"/>
+    <circle class="bintang b2" cx="140" cy="260" r="1.2"/>
+    <circle class="bintang b3" cx="230" cy="90" r="1.8"/>
+    <circle class="bintang b4" cx="320" cy="300" r="1.1"/>
+    <circle class="bintang" cx="410" cy="30" r="1.3"/>
+    <circle class="bintang b3" cx="520" cy="285" r="1.6"/>
+    <circle class="bintang b2" cx="610" cy="22" r="1.1"/>
+    <circle class="bintang b4" cx="700" cy="300" r="1.4"/>
+    <circle class="bintang" cx="780" cy="60" r="1.2"/>
+    <circle class="bintang b2" cx="870" cy="20" r="1.7"/>
+    <circle class="bintang b3" cx="1150" cy="40" r="1.3"/>
+    <circle class="bintang b4" cx="1170" cy="290" r="1.5"/>
+    <circle class="bintang" cx="960" cy="300" r="1.1"/>
+    <circle class="bintang b2" cx="35" cy="170" r="1.2"/>
+    <circle class="bintang b3" cx="1090" cy="160" r="1"/>
+  </g>
+
+  <!-- planet bercincin -->
+  <g transform="translate(985 175)">
+    <ellipse cx="0" cy="0" rx="150" ry="30" fill="none" stroke="#c9c3ff" stroke-opacity="0.35" stroke-width="6" transform="rotate(-18)"/>
+    <circle cx="0" cy="0" r="78" fill="url(#planet)"/>
+    <circle cx="-22" cy="-18" r="12" fill="#8a2f2a" opacity="0.35"/>
+    <circle cx="26" cy="22" r="8" fill="#8a2f2a" opacity="0.3"/>
+    <path d="M -146 46 A 150 30 0 0 0 146 -46" transform="rotate(-18) rotate(18)" fill="none" stroke="#c9c3ff" stroke-opacity="0.55" stroke-width="6"/>
+  </g>
+
+  <!-- roket -->
+  <g transform="translate(790 150) rotate(35)">
+    <g class="roket">
+      <path class="api" d="M -9 46 Q 0 92 9 46 Z" fill="url(#api)"/>
+      <path d="M 0 -50 C 18 -30 20 10 16 40 L -16 40 C -20 10 -18 -30 0 -50 Z" fill="#eef0ff"/>
+      <circle cx="0" cy="-8" r="9" fill="#5fd1ff" stroke="#1b1446" stroke-width="3"/>
+      <path d="M -16 20 L -30 46 L -14 40 Z" fill="#e2683c"/>
+      <path d="M 16 20 L 30 46 L 14 40 Z" fill="#e2683c"/>
+      <path d="M 0 -50 C 8 -42 12 -34 13 -28 L -13 -28 C -12 -34 -8 -42 0 -50 Z" fill="#e2683c"/>
+    </g>
+  </g>
+
+  <!-- teks -->
+  <text x="70" y="105" class="kecil">CLAUDE CODE SKILLS · BAHASA INDONESIA</text>
+  <text x="66" y="180" class="judul">🚀 seri astronot</text>
+  <text x="70" y="225" class="sub">skill buat pejuang skripsi, TA, dan tesis</text>
+  <text x="70" y="262" class="sub" style="font-size:18px; fill:#9f97e6">nulis · cekkutipan · nyaripaper · latiansidang · beresinfolder</text>
+</svg>

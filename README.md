@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://docs.claude.com/en/docs/claude-code"><img src="https://img.shields.io/badge/Claude_Code-skills-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code skills"></a>
   <img src="https://img.shields.io/badge/Bahasa-Indonesia-E11D48?style=for-the-badge" alt="Bahasa Indonesia">
-  <img src="https://img.shields.io/badge/skill-5-7B5CFF?style=for-the-badge&logo=rocket&logoColor=white" alt="5 skill">
+  <img src="https://img.shields.io/badge/skill-10-7B5CFF?style=for-the-badge&logo=rocket&logoColor=white" alt="10 skill">
   <img src="https://img.shields.io/badge/lisensi-MIT-22C55E?style=for-the-badge" alt="Lisensi MIT">
 </p>
 
@@ -33,6 +33,11 @@ Tiap skill punya repo sendiri dan dipasang di sini sebagai *submodule* di folder
 | 🔭 [**astronot-nyaripaper**](https://github.com/Afiq222/astronot-nyaripaper) | Susun *search string*, log pencarian di Excel, kriteria seleksi, alur penyaringan ala PRISMA | Waktu nyusun Bab 2 / tinjauan pustaka |
 | 🎤 [**astronot-latiansidang**](https://github.com/Afiq222/astronot-latiansidang) | Claude jadi dosen penguji: bank soal dari naskahmu, simulasi tanya-jawab, rekap kelemahan | Menjelang seminar proposal / sidang |
 | 🧹 [**astronot-beresinfolder**](https://github.com/Afiq222/astronot-beresinfolder) | Beresin folder TA tanpa ngehapus apa pun: inventaris, cari duplikat, salin ke struktur rapi dengan log | Kapan aja foldermu mulai kacau |
+| 📖 [**astronot-bacapaper**](https://github.com/Afiq222/astronot-bacapaper) | Catatan baca satu paper: masalah, metode, hasil, bukti dengan nomor halaman, batasan, kalimat layak kutip | Waktu baca paper buat Bab 2 |
+| ⚖️ [**astronot-bandingin**](https://github.com/Afiq222/astronot-bandingin) | Tabel pembanding 2–5 paper dan paragraf kebaruan yang aman (tanpa klaim "pertama di dunia") | Waktu nulis kebaruan dan tinjauan pustaka |
+| ✂️ [**astronot-padatkan**](https://github.com/Afiq222/astronot-padatkan) | Mangkas naskah yang kelebihan halaman tanpa ngubah isi dan tanpa ngerusak sitasi | Naskah mepet batas halaman |
+| 🧑‍🎓 [**astronot-humanizer-id**](https://github.com/Afiq222/astronot-humanizer-id) | Tulis ulang paragraf yang kerasa "kayak AI" jadi prosa akademik yang tenang, isi tetap sama | Kalau dosen bilang tulisanmu kayak ChatGPT |
+| 🧪 [**astronot-protokol**](https://github.com/Afiq222/astronot-protokol) | Protokol eksperimen: pembekuan aturan, data *held-out*, label kebenaran, penandaan butir | TA berupa percobaan atau pembuatan sistem |
 
 ```
 astronot/
@@ -44,14 +49,23 @@ astronot/
     ├── astronot-cekkutipan/     → github.com/Afiq222/astronot-cekkutipan
     ├── astronot-nyaripaper/     → github.com/Afiq222/astronot-nyaripaper
     ├── astronot-latiansidang/   → github.com/Afiq222/astronot-latiansidang
-    └── astronot-beresinfolder/  → github.com/Afiq222/astronot-beresinfolder
+    ├── astronot-beresinfolder/  → github.com/Afiq222/astronot-beresinfolder
+    ├── astronot-bacapaper/      → github.com/Afiq222/astronot-bacapaper
+    ├── astronot-bandingin/      → github.com/Afiq222/astronot-bandingin
+    ├── astronot-padatkan/       → github.com/Afiq222/astronot-padatkan
+    ├── astronot-humanizer-id/   → github.com/Afiq222/astronot-humanizer-id
+    └── astronot-protokol/       → github.com/Afiq222/astronot-protokol
 ```
 
 ## 🧭 Urutan pakai yang enak
 
 ```
-beresinfolder ──▶ nyaripaper ──▶ nulis ⇄ cekkutipan ──▶ latiansidang
-  (rapikan)       (Bab 2)        (revisi berulang)        (siap sidang)
+beresinfolder ──▶ nyaripaper ──▶ bacapaper ──▶ bandingin ──▶ nulis ⇄ cekkutipan
+  (rapikan)       (cari paper)   (baca)         (kebaruan)     (revisi berulang)
+                                                                   │
+                      padatkan · humanizer-id ◀────────────────────┤
+                      (muat halaman, gaya natural)                  ▼
+                                                  protokol (TA eksperimen) ──▶ latiansidang
 ```
 
 ## ⚡ Pasang semua sekaligus
@@ -104,6 +118,11 @@ Setelah itu salin ulang folder `skills/` ke `~/.claude/skills/` seperti langkah 
 | nyaripaper | ✅ termasuk log Excel | ⚠️ Excel tergantung fitur Python |
 | nulis | ⚠️ tanpa subagen | ⚠️ sebagai panduan gaya dan telaah |
 | beresinfolder | ❌ butuh folder lokal | ❌ butuh folder lokal |
+| bacapaper | ✅ unggah PDF | ✅ unggah PDF, tanpa skrip |
+| bandingin | ✅ penuh | ✅ penuh |
+| padatkan | ⚠️ usulan jalan, skrip PDF butuh Python | ⚠️ sebagai panduan |
+| humanizer-id | ✅ penuh | ✅ penuh |
+| protokol | ✅ sebagai panduan | ✅ sebagai panduan |
 
 Cara pasangnya ada di bagian **"Pakai di luar Claude Code"** di README tiap skill.
 

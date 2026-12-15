@@ -13,3 +13,18 @@
 [submodule "skills/astronot-beresinfolder"]
 	path = skills/astronot-beresinfolder
 	url = https://github.com/Afiq222/astronot-beresinfolder.git
+[submodule "skills/astronot-padatkan"]
+	path = skills/astronot-padatkan
+	url = https://github.com/Afiq222/astronot-padatkan.git
+[submodule "skills/astronot-humanizer-id"]
+	path = skills/astronot-humanizer-id
+	url = https://github.com/Afiq222/astronot-humanizer-id.git
+[submodule "skills/astronot-bacapaper"]
+	path = skills/astronot-bacapaper
+	url = https://github.com/Afiq222/astronot-bacapaper.git
+[submodule "skills/astronot-bandingin"]
+	path = skills/astronot-bandingin
+	url = https://github.com/Afiq222/astronot-bandingin.git
+[submodule "skills/astronot-protokol"]
+	path = skills/astronot-protokol
+	url = https://github.com/Afiq222/astronot-protokol.git

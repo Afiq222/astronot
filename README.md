@@ -16,15 +16,71 @@
   <img src="https://img.shields.io/github/stars/Afiq222/astronot?style=flat-square&color=7B5CFF" alt="stars">
 </p>
 
-# 🚀 astronot
+# 🚀 astronot: teman skripsi & TA kamu di Claude Code
 
-Kumpulan skill [Claude Code](https://docs.claude.com/en/docs/claude-code) buat mahasiswa tingkat akhir yang lagi berjuang sama skripsi, TA, atau tesis. Semuanya lahir dari pengalaman nyata ngerjain proposal TA yang direvisi puluhan kali, terus dirapikan biar bisa dipakai siapa aja.
+> **10 skill gratis** buat nulis skripsi, tugas akhir, dan tesis dalam Bahasa Indonesia: dari **cari paper**, **baca**, **nulis**, **cek kutipan**, **pangkas halaman**, sampai **latian sidang**. Open source, lisensi MIT.
 
-Prinsip seri ini sama semua: **naskah tetap punyamu.** Claude bantu nyusun, meriksa, dan ngejelasin, tapi keputusan tetap di tanganmu. Nggak ada yang dihapus tanpa izin, nggak ada rujukan yang dikarang, dan setiap klaim harus bisa ditunjuk halaman sumbernya.
+Semuanya lahir dari pengalaman nyata ngerjain proposal TA yang direvisi puluhan kali. Prinsipnya satu: **naskah tetap punyamu.** Claude bantu nyusun, meriksa, dan ngejelasin, tapi keputusan di tanganmu. Nggak ada berkas yang dihapus tanpa izin, nggak ada rujukan yang dikarang, dan setiap klaim harus bisa ditunjuk halaman sumbernya.
 
-## 🛰️ Isi repo
+## 😵 Lagi ngalamin ini?
 
-Tiap skill punya repo sendiri dan dipasang di sini sebagai *submodule* di folder `skills/`. Jadi kamu bisa ambil semuanya sekaligus dari repo ini, atau ambil satu skill aja dari repo aslinya.
+| Masalahmu | Skill yang nolong |
+|---|---|
+| "Bingung nyari dan nyatet paper buat Bab 2" | 🔭 [nyaripaper](https://github.com/Afiq222/astronot-nyaripaper) + 📖 [bacapaper](https://github.com/Afiq222/astronot-bacapaper) |
+| "Dosen bilang *baca paper-nya manual, AI sering salah*. Kutipanku aman nggak ya?" | 🔍 [cekkutipan](https://github.com/Afiq222/astronot-cekkutipan) |
+| "Naskahku 52 halaman, batasnya 50" | ✂️ [padatkan](https://github.com/Afiq222/astronot-padatkan) |
+| "Dosen bilang tulisanku kayak ChatGPT" | 🧑‍🎓 [humanizer-id](https://github.com/Afiq222/astronot-humanizer-id) |
+| "Revisi puluhan kali, lupa versi mana yang terbaru" | ✍️ [nulis](https://github.com/Afiq222/astronot-nulis) |
+| "Apa bedanya penelitianku dengan paper itu? Kebaruanku apa?" | ⚖️ [bandingin](https://github.com/Afiq222/astronot-bandingin) |
+| "TA-ku eksperimen, bingung nyusun protokol dan data uji" | 🧪 [protokol](https://github.com/Afiq222/astronot-protokol) |
+| "Besok sidang, takut ditanya yang aneh-aneh" | 🎤 [latiansidang](https://github.com/Afiq222/astronot-latiansidang) |
+| "Folder skripsiku berantakan: final, final_revisi, final_FIX" | 🧹 [beresinfolder](https://github.com/Afiq222/astronot-beresinfolder) |
+
+## ⚡ Pasang: kamu yang pilih
+
+Butuh [Claude Code](https://docs.claude.com/en/docs/claude-code) dan [Git](https://git-scm.com). Satu skill itu cuma folder berisi `SKILL.md`, jadi "memasang" berarti menaruh folder itu di `~/.claude/skills/`. Pilih cara yang paling cocok buatmu:
+
+**A. Semua skill sekaligus**
+
+```powershell
+# Windows (PowerShell)
+git clone --recurse-submodules https://github.com/Afiq222/astronot "$HOME\astronot"
+New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+Copy-Item -Recurse -Force "$HOME\astronot\skills\*" "$HOME\.claude\skills\"
+```
+
+```bash
+# macOS / Linux
+git clone --recurse-submodules https://github.com/Afiq222/astronot ~/astronot
+mkdir -p ~/.claude/skills && cp -R ~/astronot/skills/* ~/.claude/skills/
+```
+
+**B. Cuma skill yang kamu butuh**: clone repo skill-nya langsung ke folder skills, misalnya:
+
+```bash
+git clone https://github.com/Afiq222/astronot-cekkutipan ~/.claude/skills/astronot-cekkutipan
+```
+
+**C. Hanya untuk satu proyek**: taruh di `<folder-proyek>/.claude/skills/` (bukan di folder `~/.claude`), jadi skill cuma aktif di proyek itu.
+
+Untuk fitur yang pakai PDF atau Excel: `pip install pymupdf openpyxl`.
+
+**Perbarui:** `cd ~/astronot && git pull --recurse-submodules && git submodule update --remote --merge`, lalu salin ulang folder `skills/`.
+
+> ⚠️ Jangan pakai tombol **Download ZIP** di repo ini: GitHub nggak ikut memasukkan isi *submodule*, jadi folder `skills/` kosong. Pakai `git clone --recurse-submodules`, atau unduh ZIP dari repo masing-masing skill.
+
+**Lalu pakai:** buka Claude Code di folder skripsimu dan langsung ngobrol, misalnya:
+
+- *"Cek kutipan Bab 2-ku, PDF rujukannya di folder REFERENSI."*
+- *"Latian sidang yuk, naskahku di naskah.pdf."*
+- *"Naskahku kelebihan 2 halaman, padatkan."*
+- *"Bantu bikin search string buat tinjauan pustaka tentang <topikmu>."*
+
+Atau ketik nama skill-nya langsung, misalnya `/astronot-nulis`.
+
+## 🛰️ 10 skill di dalamnya
+
+Tiap skill punya repo sendiri dan dipasang di sini sebagai *submodule* di folder `skills/`. Mau satu skill aja? Clone repo skill-nya langsung.
 
 | Skill | Buat apa | Kapan dipakai |
 |---|---|---|
@@ -41,20 +97,13 @@ Tiap skill punya repo sendiri dan dipasang di sini sebagai *submodule* di folder
 
 ```
 astronot/
-├── README.md
-├── banner.svg
-├── LICENSE
+├── README.md · banner.svg · LICENSE
 └── skills/
-    ├── astronot-nulis/          → github.com/Afiq222/astronot-nulis
-    ├── astronot-cekkutipan/     → github.com/Afiq222/astronot-cekkutipan
-    ├── astronot-nyaripaper/     → github.com/Afiq222/astronot-nyaripaper
-    ├── astronot-latiansidang/   → github.com/Afiq222/astronot-latiansidang
-    ├── astronot-beresinfolder/  → github.com/Afiq222/astronot-beresinfolder
-    ├── astronot-bacapaper/      → github.com/Afiq222/astronot-bacapaper
-    ├── astronot-bandingin/      → github.com/Afiq222/astronot-bandingin
-    ├── astronot-padatkan/       → github.com/Afiq222/astronot-padatkan
-    ├── astronot-humanizer-id/   → github.com/Afiq222/astronot-humanizer-id
-    └── astronot-protokol/       → github.com/Afiq222/astronot-protokol
+    ├── astronot-nulis/          ├── astronot-bacapaper/
+    ├── astronot-cekkutipan/     ├── astronot-bandingin/
+    ├── astronot-nyaripaper/     ├── astronot-padatkan/
+    ├── astronot-latiansidang/   ├── astronot-humanizer-id/
+    └── astronot-beresinfolder/  └── astronot-protokol/
 ```
 
 ## 🧭 Urutan pakai yang enak
@@ -68,46 +117,17 @@ beresinfolder ──▶ nyaripaper ──▶ bacapaper ──▶ bandingin ─�
                                                   protokol (TA eksperimen) ──▶ latiansidang
 ```
 
-## ⚡ Pasang semua sekaligus
+## ❓ Pertanyaan umum
 
-Butuh [Claude Code](https://docs.claude.com/en/docs/claude-code), Git, dan Python 3.
+**Gratis?** Skill-nya gratis dan open source (MIT). Kamu tetap butuh akses ke Claude Code.
 
-**Windows (PowerShell):**
+**Ini nulisin skripsiku?** Nggak. Skill ini bantu nyari, memeriksa, merapikan, dan melatih. Naskah dan keputusannya tetap kamu yang pegang. Cek aturan kampusmu soal pemakaian AI, dan baca sendiri sumber yang kamu kutip.
 
-```powershell
-git clone --recurse-submodules https://github.com/Afiq222/astronot "$HOME\astronot"
-New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
-Copy-Item -Recurse -Force "$HOME\astronot\skills\*" "$HOME\.claude\skills\"
-pip install pymupdf openpyxl
-```
+**Aman buat naskahku?** Skill berjalan di komputermu lewat Claude Code; skrip-skripnya cuma membaca berkas yang kamu tunjuk dan menulis hasil ke folder yang jelas. Skill tidak menghapus berkas kamu.
 
-**macOS / Linux:**
+**Cuma bisa di Claude Code?** Nggak. Lihat tabel di bawah untuk claude.ai, ChatGPT, dan Gemini.
 
-```bash
-git clone --recurse-submodules https://github.com/Afiq222/astronot ~/astronot
-mkdir -p ~/.claude/skills && cp -R ~/astronot/skills/* ~/.claude/skills/
-pip install pymupdf openpyxl
-```
-
-Lalu buka Claude Code di folder TA-mu dan ketik `/astronot-nulis` (atau skill lain), atau langsung ngobrol kayak biasa: "cek kutipan Bab 2-ku", "latian sidang yuk".
-
-> ⚠️ **Jangan pakai tombol "Download ZIP" di repo ini.** GitHub nggak ikut memasukkan isi *submodule* ke ZIP, jadi folder `skills/` bakal kosong. Kalau mau ZIP, unduh dari repo masing-masing skill (tautan di tabel di atas).
-
-**Cuma mau satu skill?** Clone repo skill-nya langsung, misalnya:
-
-```bash
-git clone https://github.com/Afiq222/astronot-latiansidang ~/.claude/skills/astronot-latiansidang
-```
-
-## 🔄 Memperbarui
-
-```bash
-cd ~/astronot
-git pull --recurse-submodules
-git submodule update --remote --merge
-```
-
-Setelah itu salin ulang folder `skills/` ke `~/.claude/skills/` seperti langkah pasang.
+**Nemu bug atau punya ide?** Buka *issue* di repo skill yang bersangkutan.
 
 ## 🌍 Bukan cuma Claude Code
 
@@ -126,6 +146,10 @@ Setelah itu salin ulang folder `skills/` ke `~/.claude/skills/` seperti langkah 
 
 Cara pasangnya ada di bagian **"Pakai di luar Claude Code"** di README tiap skill.
 
+## 🔎 English summary
+
+**astronot** is a free, open-source collection of 10 [Claude Code](https://docs.claude.com/en/docs/claude-code) / Agent Skills for **Indonesian-language thesis, final-project (skripsi / tugas akhir) and academic writing**: systematic literature search, paper reading notes, paper comparison and novelty statements, version-by-version manuscript revision, citation checking against source PDFs (with highlighted evidence), page-limit trimming, de-"AI-sounding" rewrites, experiment protocols, thesis-defense practice, and non-destructive folder cleanup. MIT licensed.
+
 ## 🪐 Catatan
 
-Semua skill berlisensi MIT: bebas dipakai, diubah, dan dibagikan. Kalau nemu bug atau punya ide, buka *issue* di repo skill yang bersangkutan ya.
+Semua skill berlisensi MIT: bebas dipakai, diubah, dan dibagikan. Kalau ini nolong, kasih ⭐ di repo ini ya.

@@ -78,6 +78,7 @@
   <!-- teks -->
   <text x="70" y="105" class="kecil">CLAUDE CODE SKILLS · BAHASA INDONESIA</text>
   <text x="66" y="180" class="judul">🚀 seri astronot</text>
-  <text x="70" y="225" class="sub">skill buat pejuang skripsi, TA, dan tesis</text>
-  <text x="70" y="262" class="sub" style="font-size:18px; fill:#9f97e6">nulis · cekkutipan · nyaripaper · latiansidang · beresinfolder</text>
+  <text x="70" y="225" class="sub">10 skill buat pejuang skripsi, TA, dan tesis</text>
+  <text x="70" y="260" class="sub" style="font-size:18px; fill:#9f97e6">nulis · cekkutipan · nyaripaper · bacapaper · bandingin</text>
+  <text x="70" y="286" class="sub" style="font-size:18px; fill:#9f97e6">padatkan · humanizer-id · latiansidang · beresinfolder · protokol</text>
 </svg>

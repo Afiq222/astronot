@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Seri astronot: skill Claude Code buat pejuang skripsi, TA, dan tesis" width="100%">
+  <img src="banner.svg" alt="Series astronot: skill Claude Code buat pejuang skripsi, TA, dan tesis" width="100%">
 </p>
 
 <p align="center">
